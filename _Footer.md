@@ -1,1 +1,1 @@
-# Hooter Wiki
+# Footer Wiki
